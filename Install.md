@@ -1,5 +1,5 @@
 ### Steps 
 
-1.- xxx
-2.- yyy
+1. xxx
+2. yyy
 
